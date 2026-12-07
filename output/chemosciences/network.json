@@ -2,6 +2,3732 @@
   "schema_version": 1,
   "nodes": [
     {
+      "id": "43134668",
+      "title": "L-Cystine Is a Conserved Host-Entry Signal That Activates Development in Diverse Parasitic Nematodes Through an Olfactory Receptor.",
+      "authors": [
+        "Wang Z",
+        "Cheong MC",
+        "Vidal AH",
+        "Mishra M",
+        "Wendt G",
+        "Dillman AR",
+        "Kliewer SA",
+        "Collins JJ",
+        "Mangelsdorf DJ"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134668/",
+      "doi": "10.64898/2026.11.24.768902",
+      "related": [],
+      "journal": "bioRxiv : the preprint server for biology",
+      "preprint": true,
+      "score": 83,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "immunity",
+          "label": "Immune–sensory interactions",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "infection",
+            "parasite*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "environment",
+          "label": "Environment & exposure",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "environment*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "metabolic_state",
+          "label": "Nutrients & internal state",
+          "kind": "biology",
+          "points": 7,
+          "terms": [
+            "feeding"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "development_aging",
+          "label": "Development & aging",
+          "kind": "biology",
+          "points": 12,
+          "terms": [
+            "development*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 16,
+          "terms": [
+            "receptor*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "human"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched receptor recognition & modulation, development & aging, immune–sensory interactions. Combination: environmental context changes sensory signaling.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [
+        "2026-12-07"
+      ],
+      "editor_weeks": [
+        "2026-12-07"
+      ],
+      "versions": []
+    },
+    {
+      "id": "43134185",
+      "title": "Remodeling of Trigeminal Neuron Subtypes in Chronic Orofacial Pain.",
+      "authors": [
+        "Cook LF",
+        "Hu M",
+        "Izquierdo D",
+        "Yun S",
+        "Hall BE",
+        "Yamada KM",
+        "Kulkarni AB"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134185/",
+      "doi": "10.64898/2026.11.10.763722",
+      "related": [],
+      "journal": "bioRxiv : the preprint server for biology",
+      "preprint": true,
+      "score": 79,
+      "concepts": [
+        {
+          "id": "chemesthesis",
+          "label": "Chemesthesis",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "TRPM8",
+            "trigeminal"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "epithelial_renewal",
+          "label": "Epithelial renewal & regeneration",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "regenerat*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "neuroepithelial",
+          "label": "Nerve–tissue communication",
+          "kind": "biology",
+          "points": 18,
+          "terms": [
+            "trigeminal neuron*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "sensory_circuits",
+          "label": "Sensory circuits & coding",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "neuron*",
+            "sensory neuron*",
+            "synap*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "clinical_function",
+          "label": "Sensory function & recovery",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "pain"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "sensory_transduction",
+          "label": "Sensory transduction",
+          "kind": "mechanism",
+          "points": 8,
+          "terms": [
+            "TRPM8"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "omics",
+          "label": "Single-cell & spatial profiling",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "single cell",
+            "single-cell"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched nerve–tissue communication, sensory function & recovery, sensory circuits & coding. Combination: sensory innervation and tissue renewal.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [
+        "2026-12-07"
+      ],
+      "editor_weeks": [
+        "2026-12-07"
+      ],
+      "versions": []
+    },
+    {
+      "id": "43115094",
+      "title": "Tmem59 deficiency alters the aging-related transcriptional landscape and neuronal differentiation trajectory in globose basal cells and olfactory sensory neurons.",
+      "authors": [
+        "Zhou P",
+        "Li W",
+        "Yu Y"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115094/",
+      "doi": "10.1631/jzus.B2600335",
+      "related": [],
+      "journal": "Journal of Zhejiang University. Science. B",
+      "preprint": false,
+      "score": 75,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "epithelial_renewal",
+          "label": "Epithelial renewal & regeneration",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "epitheli*",
+            "homeostasis"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "cell_identity",
+          "label": "Cell identity & progenitors",
+          "kind": "biology",
+          "points": 20,
+          "terms": [
+            "basal cell*",
+            "differentiation"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "immunity",
+          "label": "Immune–sensory interactions",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "immun*",
+            "inflamm*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "sensory_circuits",
+          "label": "Sensory circuits & coding",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "neuron*",
+            "sensory neuron*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "development_aging",
+          "label": "Development & aging",
+          "kind": "biology",
+          "points": 12,
+          "terms": [
+            "aging"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "organoids",
+          "label": "Organoids & tissue models",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "organoid*"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "omics",
+          "label": "Single-cell & spatial profiling",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "scRNA*",
+            "single cell",
+            "single-cell"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched cell identity & progenitors, sensory circuits & coding, development & aging. Combination: cell identity in tissue context.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [
+        "2026-12-07"
+      ],
+      "editor_weeks": [
+        "2026-12-07"
+      ],
+      "versions": []
+    },
+    {
+      "id": "43131702",
+      "title": "Light and scanning Electron microscopy and immunofluorescence analysis of the tongue morphology and taste bud Organization in Mahi-Mahi (Coryphaena hippurus).",
+      "authors": [
+        "Rashwan AM",
+        "Ebrahim HA",
+        "Alsafy MAM",
+        "El-Gendy SAA",
+        "Abu-Shahba MS",
+        "Elhussieny O",
+        "Seif MA"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131702/",
+      "doi": "10.1016/j.rvsc.2026.106501",
+      "related": [],
+      "journal": "Research in veterinary science",
+      "preprint": false,
+      "score": 74,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "fungiform",
+            "taste",
+            "taste bud*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "epithelial_renewal",
+          "label": "Epithelial renewal & regeneration",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "epitheli*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "cell_identity",
+          "label": "Cell identity & progenitors",
+          "kind": "biology",
+          "points": 10,
+          "terms": [
+            "progenitor*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "tissue_context",
+          "label": "Tissue context & microenvironment",
+          "kind": "biology",
+          "points": 7,
+          "terms": [
+            "regional"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "immunity",
+          "label": "Immune–sensory interactions",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "immun*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "metabolic_state",
+          "label": "Nutrients & internal state",
+          "kind": "biology",
+          "points": 7,
+          "terms": [
+            "feeding"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "sox_identity",
+          "label": "SOX cell-identity programs",
+          "kind": "mechanism",
+          "points": 7,
+          "terms": [
+            "SOX2"
+          ],
+          "title_match": false,
+          "linkable": true
+        }
+      ],
+      "why": "Matched immune–sensory interactions, cell identity & progenitors, epithelial renewal & regeneration. Combination: cell identity in tissue context.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [
+        "2026-12-07"
+      ],
+      "editor_weeks": [
+        "2026-12-07"
+      ],
+      "versions": []
+    },
+    {
+      "id": "43134135",
+      "title": "Neuromorphic device architectures for bio-inspired olfaction: from chemiresistive sensing to perception and learning.",
+      "authors": [
+        "Song YG",
+        "Cho I"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134135/",
+      "doi": "10.1039/d6nr03094g",
+      "related": [],
+      "journal": "Nanoscale",
+      "preprint": false,
+      "score": 74,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "environment",
+          "label": "Environment & exposure",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "exposure"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "sensory_circuits",
+          "label": "Sensory circuits & coding",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "neuron*",
+            "synap*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 18,
+          "terms": [
+            "percept*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "development_aging",
+          "label": "Development & aging",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "development*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 8,
+          "terms": [
+            "receptor*",
+            "transduction"
+          ],
+          "title_match": false,
+          "linkable": true
+        }
+      ],
+      "why": "Matched crossmodal perception & learning, receptor recognition & modulation, sensory circuits & coding. Combination: environmental context changes sensory signaling.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [
+        "2026-12-07"
+      ],
+      "editor_weeks": [
+        "2026-12-07"
+      ],
+      "versions": []
+    },
+    {
+      "id": "43134738",
+      "title": "Human iPSC-derived Olfactory Sensory Organoids model olfactory function and drug response.",
+      "authors": [
+        "Singh V",
+        "Pantula A",
+        "Joshi K",
+        "Sadul O",
+        "Lagadapati N",
+        "Srikumar AK",
+        "Li N",
+        "Zhu X",
+        "Mahairaki V",
+        "Kathuria A"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134738/",
+      "doi": "10.64898/2026.11.24.769047",
+      "related": [],
+      "journal": "bioRxiv : the preprint server for biology",
+      "preprint": true,
+      "score": 74,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "cell_identity",
+          "label": "Cell identity & progenitors",
+          "kind": "biology",
+          "points": 10,
+          "terms": [
+            "differentiation",
+            "lineage*",
+            "pluripotent",
+            "stem cell*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "environment",
+          "label": "Environment & exposure",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "exposure"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "sensory_circuits",
+          "label": "Sensory circuits & coding",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "neuron*",
+            "sensory neuron*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "clinical_function",
+          "label": "Sensory function & recovery",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "olfactory function"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "development_aging",
+          "label": "Development & aging",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "development*",
+            "maturation"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "organoids",
+          "label": "Organoids & tissue models",
+          "kind": "method",
+          "points": 8,
+          "terms": [
+            "organoid*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 8,
+          "terms": [
+            "human"
+          ],
+          "title_match": true,
+          "linkable": false
+        }
+      ],
+      "why": "Matched sensory function & recovery, cell identity & progenitors, sensory circuits & coding. Combination: environmental context changes sensory signaling.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [
+        "2026-12-07"
+      ],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43134562",
+      "title": "Developmental timeline of the lateral olfactory tract innervation of piriform cortex.",
+      "authors": [
+        "Martin-Lopez E",
+        "Li H",
+        "Spence NJ",
+        "Bauman N",
+        "Estrada-Giron JM",
+        "Brennan B",
+        "Kaliszewski C",
+        "Greer CA"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134562/",
+      "doi": "10.64898/2026.11.24.768942",
+      "related": [],
+      "journal": "bioRxiv : the preprint server for biology",
+      "preprint": true,
+      "score": 72,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "cell_identity",
+          "label": "Cell identity & progenitors",
+          "kind": "biology",
+          "points": 10,
+          "terms": [
+            "differentiation"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "neuroepithelial",
+          "label": "Nerve–tissue communication",
+          "kind": "biology",
+          "points": 18,
+          "terms": [
+            "innervat*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "immunity",
+          "label": "Immune–sensory interactions",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "immun*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "sensory_circuits",
+          "label": "Sensory circuits & coding",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "neuron*",
+            "olfactory bulb",
+            "piriform",
+            "synap*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "development_aging",
+          "label": "Development & aging",
+          "kind": "biology",
+          "points": 12,
+          "terms": [
+            "development*",
+            "embryonic"
+          ],
+          "title_match": true,
+          "linkable": true
+        }
+      ],
+      "why": "Matched nerve–tissue communication, sensory circuits & coding, development & aging. Combination: cell identity in tissue context.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [
+        "2026-12-07"
+      ],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43123408",
+      "title": "Pterygopalatine Fossa: Skull Base Corridor and Potential Origin for Ectopic Olfactory Neuroblastoma-Case Report and Review of the Literature.",
+      "authors": [
+        "McGrath N",
+        "Choby G",
+        "Snyderman C",
+        "Wang EW",
+        "Bell D"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123408/",
+      "doi": "10.1007/s12105-026-01989-x",
+      "related": [],
+      "journal": "Head and neck pathology",
+      "preprint": false,
+      "score": 69,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "distributed",
+          "label": "Distributed chemical sensing",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "ectopic olfactory"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "cell_identity",
+          "label": "Cell identity & progenitors",
+          "kind": "biology",
+          "points": 10,
+          "terms": [
+            "lineage*",
+            "sustentacular"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "sensory_circuits",
+          "label": "Sensory circuits & coding",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "synap*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "clinical_function",
+          "label": "Sensory function & recovery",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "radiotherapy"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 8,
+          "terms": [
+            "receptor*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "sox_identity",
+          "label": "SOX cell-identity programs",
+          "kind": "mechanism",
+          "points": 7,
+          "terms": [
+            "SOX2"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "patient*"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched cell identity & progenitors, sensory function & recovery, receptor recognition & modulation.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [
+        "2026-12-07"
+      ],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43122427",
+      "title": "GABA Homeostasis Function of Drosophila Astrocytes Drives Perception-Habituation Equilibrium and Seizure-Paralysis Balance.",
+      "authors": [
+        "Mandal S",
+        "Mandal S",
+        "Sahoo S",
+        "Das A"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122427/",
+      "doi": "10.1002/glia.70286",
+      "related": [],
+      "journal": "Glia",
+      "preprint": false,
+      "score": 68,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 12,
+          "terms": [
+            "odor*",
+            "olfact*"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "epithelial_renewal",
+          "label": "Epithelial renewal & regeneration",
+          "kind": "biology",
+          "points": 18,
+          "terms": [
+            "homeostasis"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "sensory_circuits",
+          "label": "Sensory circuits & coding",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "neurotransmitter*",
+            "synap*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 18,
+          "terms": [
+            "percept*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 8,
+          "terms": [
+            "pharmacolog*",
+            "receptor*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "sensory_transduction",
+          "label": "Sensory transduction",
+          "kind": "mechanism",
+          "points": 8,
+          "terms": [
+            "calcium signaling"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "perturbation",
+          "label": "Functional perturbation",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "inhibition"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched epithelial renewal & regeneration, crossmodal perception & learning, receptor recognition & modulation.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [
+        "2026-12-07"
+      ],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43109821",
+      "title": "Higher Plasma Tumor Necrosis Factor Alpha Is Associated With Smaller MRI-derived Olfactory Bulb Volume Across the Cognitive Spectrum.",
+      "authors": [
+        "Zhang G",
+        "Guo Y",
+        "Zhang K",
+        "Liu T",
+        "Huang W",
+        "Chen F"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109821/",
+      "doi": "10.1016/j.acra.2026.11.016",
+      "related": [],
+      "journal": "Academic radiology",
+      "preprint": false,
+      "score": 64,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "immunity",
+          "label": "Immune–sensory interactions",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "inflamm*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "sensory_circuits",
+          "label": "Sensory circuits & coding",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "olfactory bulb"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "clinical_function",
+          "label": "Sensory function & recovery",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "olfactory function"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "development_aging",
+          "label": "Development & aging",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "aging"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "clinical",
+            "participant*"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched sensory circuits & coding, sensory function & recovery, immune–sensory interactions.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [
+        "2026-12-07"
+      ],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43119809",
+      "title": "Acute effects of the dietary sweetener sucralose on vasomotricity: role of TAS1R2/TAS1R3 sweet taste receptors.",
+      "authors": [
+        "Pallot F",
+        "Battault S",
+        "Guigui A",
+        "Cumps J",
+        "Haydar J",
+        "de Santa Barbara P",
+        "Sigaudo-Roussel D",
+        "Fenech C",
+        "Horman S",
+        "Briand L",
+        "Leloup C",
+        "Borel AL",
+        "Arvieux C",
+        "Roustit M",
+        "Landrier JF",
+        "Reboul C",
+        "Meyer G",
+        "Walther G"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119809/",
+      "doi": "10.1016/j.numecd.2026.105087",
+      "related": [],
+      "journal": "Nutrition, metabolism, and cardiovascular diseases : NMCD",
+      "preprint": false,
+      "score": 64,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "TAS1R*",
+            "taste"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "environment",
+          "label": "Environment & exposure",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "exposure"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 16,
+          "terms": [
+            "receptor*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "sensory_transduction",
+          "label": "Sensory transduction",
+          "kind": "mechanism",
+          "points": 16,
+          "terms": [
+            "TAS1R*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "perturbation",
+          "label": "Functional perturbation",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "knockout"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "cohort",
+            "human"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched receptor recognition & modulation, sensory transduction, environment & exposure. Combination: environmental context changes sensory signaling.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43143008",
+      "title": "Sex-biased odorant receptor expression in the antenna of Musca domestica identifies candidate pheromone receptors.",
+      "authors": [
+        "Boyi J",
+        "Pitts RJ"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143008/",
+      "doi": "10.1016/j.cbd.2026.102102",
+      "related": [],
+      "journal": "Comparative biochemistry and physiology. Part D, Genomics & proteomics",
+      "preprint": false,
+      "score": 64,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "odor*",
+            "odorant receptor*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "cell_identity",
+          "label": "Cell identity & progenitors",
+          "kind": "biology",
+          "points": 10,
+          "terms": [
+            "lineage*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "development_aging",
+          "label": "Development & aging",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "development*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 16,
+          "terms": [
+            "receptor*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "omics",
+          "label": "Single-cell & spatial profiling",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "RNA-seq",
+            "transcriptom*"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "computation",
+          "label": "Computational & structural methods",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "in silico"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched receptor recognition & modulation, cell identity & progenitors, development & aging.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43109371",
+      "title": "Luteolin Alleviates Neurogenic Inflammation in Ovalbumin-Induced Combined Allergic Rhinitis and Asthma Syndrome Mice Through TRPV1/ERK-Related Signaling.",
+      "authors": [
+        "Li J",
+        "Mirodilova F",
+        "Lei L"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109371/",
+      "doi": "10.1159/iaa/adfag036",
+      "related": [],
+      "journal": "International archives of allergy and immunology",
+      "preprint": false,
+      "score": 63,
+      "concepts": [
+        {
+          "id": "chemesthesis",
+          "label": "Chemesthesis",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "TRPV1"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "tissue_context",
+          "label": "Tissue context & microenvironment",
+          "kind": "biology",
+          "points": 7,
+          "terms": [
+            "mucosa*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "immunity",
+          "label": "Immune–sensory interactions",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "IL-13",
+            "cytokine*",
+            "immun*",
+            "inflamm*",
+            "interleukin*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "sensory_transduction",
+          "label": "Sensory transduction",
+          "kind": "mechanism",
+          "points": 16,
+          "terms": [
+            "TRPV1"
+          ],
+          "title_match": true,
+          "linkable": true
+        }
+      ],
+      "why": "Matched immune–sensory interactions, sensory transduction, tissue context & microenvironment.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43121174",
+      "title": "How Real-time Blood Glucose Shapes Sweet Taste Sensitivity: A Comparative Study in Diabetic and Healthy Subjects.",
+      "authors": [
+        "Verghese S",
+        "Sneha PM",
+        "Raj JM",
+        "Maliyakkal DJ",
+        "Tommy AA",
+        "Elavanal CG"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121174/",
+      "doi": "10.59556/japi.74.1745",
+      "related": [],
+      "journal": "The Journal of the Association of Physicians of India",
+      "preprint": false,
+      "score": 61,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "taste"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "percept*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "clinical_function",
+          "label": "Sensory function & recovery",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "taste sensitivity"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 8,
+          "terms": [
+            "pharmacolog*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "patient*"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched sensory function & recovery, crossmodal perception & learning, receptor recognition & modulation.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43110286",
+      "title": "Fatty acid taste: time for formal recognition From basic taste controversy to alimentary taste.",
+      "authors": [
+        "Besnard P",
+        "Costanzo A",
+        "Keast R"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110286/",
+      "doi": "10.1016/j.neubiorev.2026.107127",
+      "related": [],
+      "journal": "Neuroscience and biobehavioral reviews",
+      "preprint": false,
+      "score": 60,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "gustat*",
+            "orosens*",
+            "taste",
+            "taste bud*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 12,
+          "terms": [
+            "olfact*",
+            "retronasal"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "multisensory",
+            "percept*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "metabolic_state",
+          "label": "Nutrients & internal state",
+          "kind": "biology",
+          "points": 14,
+          "terms": [
+            "fatty acid*",
+            "nutrient*",
+            "obesity"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 8,
+          "terms": [
+            "receptor*"
+          ],
+          "title_match": false,
+          "linkable": true
+        }
+      ],
+      "why": "Matched nutrients & internal state, crossmodal perception & learning, receptor recognition & modulation. Combination: multiple chemical-sensing systems.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43119302",
+      "title": "Saponin-targeted isolation and sweet-taste potency of oleanane-type triterpenoid saponins from the stem of Albizia myriophylla (Fabaceae).",
+      "authors": [
+        "Pertuit D",
+        "Njonté Wouamba SC",
+        "Penouilh MJ",
+        "Picquet M",
+        "Watakajaturaphon S",
+        "Promyos P",
+        "Yeerong N",
+        "Jantrawut P",
+        "Belloir C",
+        "Briand L",
+        "Mitaine-Offer AC"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119302/",
+      "doi": "10.1016/j.fitote.2026.107595",
+      "related": [],
+      "journal": "Fitoterapia",
+      "preprint": false,
+      "score": 60,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "TAS1R*",
+            "taste"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "percept*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "metabolic_state",
+          "label": "Nutrients & internal state",
+          "kind": "biology",
+          "points": 7,
+          "terms": [
+            "metaboli*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 8,
+          "terms": [
+            "receptor*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "sensory_transduction",
+          "label": "Sensory transduction",
+          "kind": "mechanism",
+          "points": 8,
+          "terms": [
+            "TAS1R*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "human"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched crossmodal perception & learning, receptor recognition & modulation, sensory transduction.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43135124",
+      "title": "A narrative review of how olfactory system, glymphatic system, and inflammatory responses may mediate cognitive loss and recovery individually or with their interactions.",
+      "authors": [
+        "Leon M",
+        "Woo CC"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135124/",
+      "doi": "10.3389/fnagi.2026.1987969",
+      "related": [],
+      "journal": "Frontiers in aging neuroscience",
+      "preprint": false,
+      "score": 60,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "immunity",
+          "label": "Immune–sensory interactions",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "inflamm*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "clinical_function",
+          "label": "Sensory function & recovery",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "recovery"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "development_aging",
+          "label": "Development & aging",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "development*"
+          ],
+          "title_match": false,
+          "linkable": true
+        }
+      ],
+      "why": "Matched sensory function & recovery, immune–sensory interactions, development & aging.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43125833",
+      "title": "Comprehensive flavor characterization of fish sauce at different aging stages: an integrated flavoromics approach from sensory perception to molecular mechanisms.",
+      "authors": [
+        "Lu K",
+        "Zheng Y",
+        "Ma Y",
+        "Zhang Y",
+        "Ji G",
+        "Su T",
+        "Yang M",
+        "Xie W"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125833/",
+      "doi": "10.1016/j.foodchem.2026.152441",
+      "related": [],
+      "journal": "Food chemistry",
+      "preprint": false,
+      "score": 58,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 12,
+          "terms": [
+            "odor*",
+            "olfact*"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 18,
+          "terms": [
+            "percept*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "development_aging",
+          "label": "Development & aging",
+          "kind": "biology",
+          "points": 12,
+          "terms": [
+            "aging"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 8,
+          "terms": [
+            "ligand*",
+            "receptor*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "computation",
+          "label": "Computational & structural methods",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "molecular dynamics",
+            "simulation*"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "sensory evaluation"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched crossmodal perception & learning, development & aging, receptor recognition & modulation.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43134212",
+      "title": "A chemosensory circuit for microbial metabolite-guided attraction in C. elegans.",
+      "authors": [
+        "Tsai TL",
+        "Rubiano RR",
+        "Aballay A"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134212/",
+      "doi": "10.64898/2026.11.18.767703",
+      "related": [],
+      "journal": "bioRxiv : the preprint server for biology",
+      "preprint": true,
+      "score": 56,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 12,
+          "terms": [
+            "odor*",
+            "olfact*"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "immunity",
+          "label": "Immune–sensory interactions",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "bacterial",
+            "infection",
+            "microbial"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "sensory_circuits",
+          "label": "Sensory circuits & coding",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "neuron*",
+            "sensory neuron*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "metabolic_state",
+          "label": "Nutrients & internal state",
+          "kind": "biology",
+          "points": 14,
+          "terms": [
+            "metaboli*",
+            "metabolis*",
+            "nutrient*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "perturbation",
+          "label": "Functional perturbation",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "mutant*"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "human"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched immune–sensory interactions, nutrients & internal state, sensory circuits & coding.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43114350",
+      "title": "Targeting GLP-1 signaling and barrier integrity with Leanskolin™, a standardized Coleus forskohlii extract: a Caco-2 cell-based study for metabolic health support.",
+      "authors": [
+        "Sudeep HV",
+        "Kumara TPP",
+        "Lingaraju HB",
+        "Shyamprasad K"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114350/",
+      "doi": "10.1186/s12906-026-05590-1",
+      "related": [],
+      "journal": "BMC complementary medicine and therapies",
+      "preprint": false,
+      "score": 55,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 12,
+          "terms": [
+            "TAS2R*",
+            "taste"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "distributed",
+          "label": "Distributed chemical sensing",
+          "kind": "domain",
+          "points": 12,
+          "terms": [
+            "enteroendocrine"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "metabolic_state",
+          "label": "Nutrients & internal state",
+          "kind": "biology",
+          "points": 14,
+          "terms": [
+            "GLP-1",
+            "incretin",
+            "metaboli*",
+            "nutrient*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 8,
+          "terms": [
+            "receptor*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "sensory_transduction",
+          "label": "Sensory transduction",
+          "kind": "mechanism",
+          "points": 8,
+          "terms": [
+            "TAS2R*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "organoids",
+          "label": "Organoids & tissue models",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "in vitro"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "perturbation",
+          "label": "Functional perturbation",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "inhibition"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched nutrients & internal state, receptor recognition & modulation, sensory transduction. Combination: multiple chemical-sensing systems.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43133079",
+      "title": "The zebrafish model of age-associated changes in olfaction: biphasic changes in neurobehavioral responses over life.",
+      "authors": [
+        "Shahriari A",
+        "Doty D",
+        "Stewart CB",
+        "Neraasen A",
+        "Steffler MV",
+        "Hall ZJ",
+        "Tierney KB"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133079/",
+      "doi": "10.1007/s11357-026-02694-x",
+      "related": [],
+      "journal": "GeroScience",
+      "preprint": false,
+      "score": 55,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "odor*",
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "epithelial_renewal",
+          "label": "Epithelial renewal & regeneration",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "epitheli*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "sensory_circuits",
+          "label": "Sensory circuits & coding",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "neuron*",
+            "sensory neuron*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "clinical_function",
+          "label": "Sensory function & recovery",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "olfactory dysfunction"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "development_aging",
+          "label": "Development & aging",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "lifespan"
+          ],
+          "title_match": false,
+          "linkable": true
+        }
+      ],
+      "why": "Matched epithelial renewal & regeneration, sensory function & recovery, sensory circuits & coding.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43137857",
+      "title": "Olfactory Mucosa-Derived Mesenchymal Stem/Stromal Cells for Olfactory Dysfunction After Endoscopic Endonasal Skull Base Surgery.",
+      "authors": [
+        "Wang L",
+        "Jiang J",
+        "Li X",
+        "Yu Z"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137857/",
+      "doi": "10.1007/s12015-026-11247-w",
+      "related": [],
+      "journal": "Stem cell reviews and reports",
+      "preprint": false,
+      "score": 54,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "tissue_context",
+          "label": "Tissue context & microenvironment",
+          "kind": "biology",
+          "points": 14,
+          "terms": [
+            "mesenchym*",
+            "mucosa*",
+            "stromal"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "clinical_function",
+          "label": "Sensory function & recovery",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "olfactory dysfunction"
+          ],
+          "title_match": true,
+          "linkable": true
+        }
+      ],
+      "why": "Matched sensory function & recovery, tissue context & microenvironment.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43142099",
+      "title": "Operational and infection-control lessons learned from protecting frontline healthcare workers during a pandemic: Evidence from tertiary hospital case-control data.",
+      "authors": [
+        "Khapre M",
+        "Gehlot M",
+        "Saxena V",
+        "Bahurupi Y",
+        "Sinha S",
+        "S TRK",
+        "Kalita D"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142099/",
+      "doi": "10.4103/jfmpc.jfmpc_2083_25",
+      "related": [],
+      "journal": "Journal of family medicine and primary care",
+      "preprint": false,
+      "score": 51,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 12,
+          "terms": [
+            "ageusia"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 12,
+          "terms": [
+            "anosmia"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "immunity",
+          "label": "Immune–sensory interactions",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "infection"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "environment",
+          "label": "Environment & exposure",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "environment*",
+            "exposure"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "clinical_function",
+          "label": "Sensory function & recovery",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "anosmia"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "clinical",
+            "participant*",
+            "patient*"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched immune–sensory interactions, sensory function & recovery, environment & exposure. Combination: multiple chemical-sensing systems.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43143340",
+      "title": "Perceptual interactions of key aroma compounds in hawthorn juice and their enhancement of sweetness via sensory analysis, molecular docking and molecular dynamics simulation.",
+      "authors": [
+        "Lou X",
+        "Liu S",
+        "Yu H",
+        "Chen C",
+        "Tian H"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143340/",
+      "doi": "10.1016/j.foodres.2026.121132",
+      "related": [],
+      "journal": "Food research international (Ottawa, Ont.)",
+      "preprint": false,
+      "score": 51,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 12,
+          "terms": [
+            "T1R2",
+            "T1R3",
+            "taste"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 12,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 18,
+          "terms": [
+            "cross-modal",
+            "percept*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 8,
+          "terms": [
+            "ligand*",
+            "receptor*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "computation",
+          "label": "Computational & structural methods",
+          "kind": "method",
+          "points": 8,
+          "terms": [
+            "molecular dynamics",
+            "simulation*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "sensory evaluation"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched crossmodal perception & learning, receptor recognition & modulation. Combination: multiple chemical-sensing systems.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43123163",
+      "title": "A nanoscale atlas of extracellular vesicles and particles in Drosophila olfactory sensilla.",
+      "authors": [
+        "Vijayakumar P",
+        "Cauwenberghs K",
+        "Garg M",
+        "Choy J",
+        "Charara S",
+        "McKaughan Q",
+        "Su CY"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123163/",
+      "doi": "10.7554/eLife.112252",
+      "related": [
+        {
+          "type": "UpdateOf",
+          "pmid": "42282697"
+        }
+      ],
+      "journal": "eLife",
+      "preprint": false,
+      "score": 50,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "neuroepithelial",
+          "label": "Nerve–tissue communication",
+          "kind": "biology",
+          "points": 18,
+          "terms": [
+            "extracellular vesicle*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "sensory_circuits",
+          "label": "Sensory circuits & coding",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "neuron*"
+          ],
+          "title_match": false,
+          "linkable": true
+        }
+      ],
+      "why": "Matched nerve–tissue communication, sensory circuits & coding.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43128056",
+      "title": "Idiopathic olfactory dysfunction.",
+      "authors": [
+        "Mulvad BS",
+        "Møller P",
+        "Stankevice D",
+        "Ovesen T"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128056/",
+      "doi": "10.61409/A04260307",
+      "related": [],
+      "journal": "Danish medical journal",
+      "preprint": false,
+      "score": 49,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 12,
+          "terms": [
+            "taste"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "clinical_function",
+          "label": "Sensory function & recovery",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "olfactory dysfunction"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "clinical",
+            "cohort",
+            "patient*"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched sensory function & recovery. Combination: multiple chemical-sensing systems.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43110235",
+      "title": "The effect of food and non-food odors on inhibitory control in obesity.",
+      "authors": [
+        "Albayay J",
+        "Scarpina F",
+        "Serini M",
+        "Tagini S",
+        "Mauro A",
+        "Scacchi M",
+        "Parma V",
+        "Castiello U",
+        "Zampini M"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110235/",
+      "doi": "10.1016/j.appet.2026.108839",
+      "related": [],
+      "journal": "Appetite",
+      "preprint": false,
+      "score": 48,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "odor*",
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "environment",
+          "label": "Environment & exposure",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "exposure"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "metabolic_state",
+          "label": "Nutrients & internal state",
+          "kind": "biology",
+          "points": 14,
+          "terms": [
+            "obesity"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "participant*"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched nutrients & internal state, environment & exposure.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43124580",
+      "title": "ScentOR: Semantic-Only Heterogeneous Knowledge Distillation for Odorant Receptor Deorphanization.",
+      "authors": [
+        "Kim EC",
+        "Jung Y"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124580/",
+      "doi": "10.1021/acs.jcim.6c02123",
+      "related": [],
+      "journal": "Journal of chemical information and modeling",
+      "preprint": false,
+      "score": 48,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "odor*",
+            "odorant receptor*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 16,
+          "terms": [
+            "ligand*",
+            "receptor*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "organoids",
+          "label": "Organoids & tissue models",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "three-dimensional"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "computation",
+          "label": "Computational & structural methods",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "in silico"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched receptor recognition & modulation.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43140244",
+      "title": "A Noble Metal-Doped SnO2/Reduced Graphene Oxide Sensor Array with Machine Learning for Petrochemical Odor Detection.",
+      "authors": [
+        "Li H",
+        "Feng Y",
+        "Li Q",
+        "Peng J",
+        "Li W",
+        "Song Y",
+        "Li B",
+        "Xiao A"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140244/",
+      "doi": "10.1021/acssensors.6c03832",
+      "related": [],
+      "journal": "ACS sensors",
+      "preprint": false,
+      "score": 47,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "odor*",
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "environment",
+          "label": "Environment & exposure",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "environment*",
+            "temperature"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "percept*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "computation",
+          "label": "Computational & structural methods",
+          "kind": "method",
+          "points": 8,
+          "terms": [
+            "machine learning"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "human"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched crossmodal perception & learning, environment & exposure.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43136259",
+      "title": "[Salivary and swallowing disorders in working-age adults: prevalence and associations with psychoemotional status, behavioural and pharmacological risk factors (online survey results)].",
+      "authors": [
+        "Oganesiants EL"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136259/",
+      "doi": "10.33029/0042-8833-2026-95-5-60-69",
+      "related": [],
+      "journal": "Voprosy pitaniia",
+      "preprint": false,
+      "score": 46,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 12,
+          "terms": [
+            "dysgeusia",
+            "taste"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "oral_bridge",
+          "label": "Oral & dental biology",
+          "kind": "domain",
+          "points": 8,
+          "terms": [
+            "salivary gland*"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "tissue_context",
+          "label": "Tissue context & microenvironment",
+          "kind": "biology",
+          "points": 14,
+          "terms": [
+            "saliva*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 16,
+          "terms": [
+            "pharmacolog*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "participant*"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched receptor recognition & modulation, tissue context & microenvironment.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43138078",
+      "title": "Multi-nodal regulation of olfactory dishabituation in Drosophila.",
+      "authors": [
+        "Charonitakis AG",
+        "Pasadaki S",
+        "Georganta EM",
+        "Foka K",
+        "Semelidou O",
+        "Skoulakis EMC"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138078/",
+      "doi": "10.7554/eLife.106322",
+      "related": [],
+      "journal": "eLife",
+      "preprint": false,
+      "score": 45,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "odor*",
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "sensory_circuits",
+          "label": "Sensory circuits & coding",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "neuron*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "cross-modal"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "perturbation",
+          "label": "Functional perturbation",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "silencing"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched crossmodal perception & learning, sensory circuits & coding.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43108152",
+      "title": "Biophysically relevant network model of the piriform cortex predicts odor frequency encoding using network mechanisms.",
+      "authors": [
+        "Kumar A",
+        "Chaudhari O",
+        "Jindal M",
+        "Modi A",
+        "Dasgupta D"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108152/",
+      "doi": "10.1007/s10827-026-00958-1",
+      "related": [],
+      "journal": "Journal of computational neuroscience",
+      "preprint": false,
+      "score": 44,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "odor*",
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "sensory_circuits",
+          "label": "Sensory circuits & coding",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "neuron*",
+            "olfactory bulb",
+            "piriform",
+            "synap*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "perturbation",
+          "label": "Functional perturbation",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "inhibition",
+            "knockout"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched sensory circuits & coding.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43118927",
+      "title": "Decorrelation by gain control in the mouse olfactory bulb.",
+      "authors": [
+        "Tootoonian S",
+        "Yang Y",
+        "Schaefer AT",
+        "Ackels T"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118927/",
+      "doi": "10.1016/j.cub.2026.11.010",
+      "related": [],
+      "journal": "Current biology : CB",
+      "preprint": false,
+      "score": 44,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "odor*",
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "sensory_circuits",
+          "label": "Sensory circuits & coding",
+          "kind": "biology",
+          "points": 16,
+          "terms": [
+            "odor representation*",
+            "olfactory bulb"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "perturbation",
+          "label": "Functional perturbation",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "calcium imaging"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched sensory circuits & coding.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43135037",
+      "title": "Differential charged-residue signatures across non-olfactory and olfactory class A G protein-coupled receptors.",
+      "authors": [
+        "Serrano-Marín J",
+        "Griñán-Ferré C",
+        "Pallàs M",
+        "Franco R"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135037/",
+      "doi": "10.3389/fphar.2026.1966925",
+      "related": [],
+      "journal": "Frontiers in pharmacology",
+      "preprint": false,
+      "score": 44,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "receptor_pharmacology",
+          "label": "Receptor recognition & modulation",
+          "kind": "mechanism",
+          "points": 16,
+          "terms": [
+            "receptor*"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "human"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched receptor recognition & modulation.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43142541",
+      "title": "Chronic Cocaine Exposure Negatively Impacts Long-COVID-Like Outcomes Produced by the SARS-CoV-2 Spike Protein in the Rat.",
+      "authors": [
+        "Davis SE",
+        "Stern DR",
+        "Inan S",
+        "Vu E",
+        "Lopez D",
+        "Anwuri F",
+        "Ghilotti MG",
+        "Meissler JJ",
+        "Unterwald EM"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142541/",
+      "doi": "10.1007/s11481-026-10333-7",
+      "related": [],
+      "journal": "Journal of neuroimmune pharmacology : the official journal of the Society on NeuroImmune Pharmacology",
+      "preprint": false,
+      "score": 44,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 12,
+          "terms": [
+            "odor*",
+            "olfact*"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "immunity",
+          "label": "Immune–sensory interactions",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "interleukin*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "environment",
+          "label": "Environment & exposure",
+          "kind": "biology",
+          "points": 12,
+          "terms": [
+            "exposure"
+          ],
+          "title_match": true,
+          "linkable": true
+        },
+        {
+          "id": "clinical_function",
+          "label": "Sensory function & recovery",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "pain"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "clinical"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched environment & exposure, sensory function & recovery, immune–sensory interactions.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43130148",
+      "title": "Self-aggregation of steviol glycosides modulates partitioning and taste perception in multiphase emulsion systems.",
+      "authors": [
+        "Yang Y",
+        "Wang G",
+        "Xu M",
+        "Guo J",
+        "Yang X",
+        "Wan Z"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130148/",
+      "doi": "10.1039/d6fo04321f",
+      "related": [],
+      "journal": "Food & function",
+      "preprint": false,
+      "score": 42,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "taste"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 18,
+          "terms": [
+            "percept*"
+          ],
+          "title_match": true,
+          "linkable": true
+        }
+      ],
+      "why": "Matched crossmodal perception & learning.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43108079",
+      "title": "An LLM-driven Chinese Corpus of Human Olfactory Descriptions and Entity Annotations.",
+      "authors": [
+        "Yan W",
+        "He Z",
+        "Guo X",
+        "Hao R",
+        "Zuo M"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108079/",
+      "doi": "10.1038/s41597-026-08117-y",
+      "related": [],
+      "journal": "Scientific data",
+      "preprint": false,
+      "score": 41,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "odor*",
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "percept*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "computation",
+          "label": "Computational & structural methods",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "computational"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 8,
+          "terms": [
+            "human"
+          ],
+          "title_match": true,
+          "linkable": false
+        }
+      ],
+      "why": "Matched crossmodal perception & learning.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43114856",
+      "title": "Canine sensitivity to odorants associated with plastic explosives.",
+      "authors": [
+        "Lambert CT",
+        "Medrano AC",
+        "Cupp GN",
+        "Prada-Tiedemann PA",
+        "Aviles-Rosa EO",
+        "Hall NJ"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114856/",
+      "doi": "10.1093/chemse/bjag034",
+      "related": [],
+      "journal": "Chemical senses",
+      "preprint": false,
+      "score": 39,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "odor*",
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "percept*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "development_aging",
+          "label": "Development & aging",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "development*"
+          ],
+          "title_match": false,
+          "linkable": true
+        }
+      ],
+      "why": "Matched crossmodal perception & learning, development & aging.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43138093",
+      "title": "The Impact of Olfactory Stimuli in Virtual Reality on User Experience: A Systematic Review.",
+      "authors": [
+        "Lai M",
+        "Cascarano P",
+        "Marfia G"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138093/",
+      "doi": "10.1109/TVCG.2026.3760686",
+      "related": [],
+      "journal": "IEEE transactions on visualization and computer graphics",
+      "preprint": false,
+      "score": 39,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "environment",
+          "label": "Environment & exposure",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "exposure"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "percept*"
+          ],
+          "title_match": false,
+          "linkable": true
+        }
+      ],
+      "why": "Matched crossmodal perception & learning, environment & exposure.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43141181",
+      "title": "Integrating physicochemical properties into an augmented 3D molecular learning framework for taste prediction.",
+      "authors": [
+        "Shin H",
+        "Lee SH"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43141181/",
+      "doi": "10.1016/j.crfs.2026.101623",
+      "related": [],
+      "journal": "Current research in food science",
+      "preprint": false,
+      "score": 38,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "taste"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "development_aging",
+          "label": "Development & aging",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "development*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "organoids",
+          "label": "Organoids & tissue models",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "three-dimensional"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "computation",
+          "label": "Computational & structural methods",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "deep learning"
+          ],
+          "title_match": false,
+          "linkable": false
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "human"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched development & aging.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43123912",
+      "title": "Individual taste preferences predict cortical taste dynamics but are modified by experience.",
+      "authors": [
+        "Maigler KC",
+        "Lin JY",
+        "Crouse E",
+        "Stone B",
+        "Craddock AE",
+        "Katz DB"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123912/",
+      "doi": "10.7554/eLife.110155",
+      "related": [
+        {
+          "type": "UpdateOf",
+          "pmid": "41394671"
+        }
+      ],
+      "journal": "eLife",
+      "preprint": false,
+      "score": 37,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "gustat*",
+            "taste"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "lick*",
+            "palatability",
+            "percept*"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "perturbation",
+          "label": "Functional perturbation",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "electrophysiology"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched crossmodal perception & learning.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43108866",
+      "title": "What is the next frontier for olfaction research? Current practice, translational challenges, and future directions.",
+      "authors": [
+        "Lein A",
+        "Liu DT"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108866/",
+      "doi": "10.1097/MOO.0000000000001167",
+      "related": [],
+      "journal": "Current opinion in otolaryngology & head and neck surgery",
+      "preprint": false,
+      "score": 36,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "clinical_function",
+          "label": "Sensory function & recovery",
+          "kind": "biology",
+          "points": 8,
+          "terms": [
+            "olfactory dysfunction",
+            "olfactory function"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "clinical",
+            "patient*"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched sensory function & recovery.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43126171",
+      "title": "Beyond vision and hearing: rethinking the sensory domain of intrinsic capacity with gustatory function.",
+      "authors": [
+        "Dibello V",
+        "Panza F"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126171/",
+      "doi": "10.1016/j.lanhl.2026.100948",
+      "related": [],
+      "journal": "The lancet. Healthy longevity",
+      "preprint": false,
+      "score": 34,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "gustat*",
+            "taste"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "development_aging",
+          "label": "Development & aging",
+          "kind": "biology",
+          "points": 6,
+          "terms": [
+            "ageing"
+          ],
+          "title_match": false,
+          "linkable": true
+        },
+        {
+          "id": "human_studies",
+          "label": "Human & clinical studies",
+          "kind": "method",
+          "points": 4,
+          "terms": [
+            "clinical"
+          ],
+          "title_match": false,
+          "linkable": false
+        }
+      ],
+      "why": "Matched development & aging.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43113200",
+      "title": "Olfactory sensitivity to natural and artificial odours in Pacific salmon.",
+      "authors": [
+        "May D",
+        "Quinn TP",
+        "Johnson M",
+        "Kamran M",
+        "Noakes DLG",
+        "Dittman AH"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113200/",
+      "doi": "10.1111/jfb.70749",
+      "related": [],
+      "journal": "Journal of fish biology",
+      "preprint": false,
+      "score": 33,
+      "concepts": [
+        {
+          "id": "smell",
+          "label": "Smell",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "odour*",
+            "olfact*"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "epithelial_renewal",
+          "label": "Epithelial renewal & regeneration",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "epitheli*"
+          ],
+          "title_match": false,
+          "linkable": true
+        }
+      ],
+      "why": "Matched epithelial renewal & regeneration.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
+      "id": "43138980",
+      "title": "Dual-phase taste masking of Panax notoginseng fast-dissolving powder using steviol glycosides and cocoa butter.",
+      "authors": [
+        "Ru H",
+        "Yang J",
+        "Guo Z",
+        "Han X",
+        "Lin J",
+        "Zhang D"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138980/",
+      "doi": "10.1016/j.foodchem.2026.152217",
+      "related": [],
+      "journal": "Food chemistry",
+      "preprint": false,
+      "score": 33,
+      "concepts": [
+        {
+          "id": "taste",
+          "label": "Taste",
+          "kind": "domain",
+          "points": 24,
+          "terms": [
+            "taste"
+          ],
+          "title_match": true,
+          "linkable": false
+        },
+        {
+          "id": "multisensory",
+          "label": "Crossmodal perception & learning",
+          "kind": "biology",
+          "points": 9,
+          "terms": [
+            "percept*"
+          ],
+          "title_match": false,
+          "linkable": true
+        }
+      ],
+      "why": "Matched crossmodal perception & learning.",
+      "weeks": [
+        "2026-12-07"
+      ],
+      "selected_weeks": [],
+      "editor_weeks": [],
+      "versions": []
+    },
+    {
       "id": "43089759",
       "title": "From Composition to Perception: Venus Flytrap Domain Biosensors of the Human Sweet Taste Receptor for Quantifying Sweetness.",
       "authors": [

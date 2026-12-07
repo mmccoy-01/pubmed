@@ -2,6 +2,15 @@
   "schema_version": 1,
   "runs": [
     {
+      "id": "2026-12-07",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "count": 10,
+      "candidates": 104,
+      "eligible": 45,
+      "path": "2026-12-07/digest.json"
+    },
+    {
       "id": "2026-11-30",
       "start": "2026-11-23",
       "end": "2026-11-29",
